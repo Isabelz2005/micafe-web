@@ -7,7 +7,7 @@ const productos = [
     categoria: "cafe",
     precio: 7.00,
     descripcion: "Espresso intenso recién extraído con crema dorada y aroma característico de MI CAFÉ.",
-    imagen: "img/CafeH.jpg"
+    imagen: "CafeH.jpg"
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const productos = [
     categoria: "cafe",
     precio: 8.50,
     descripcion: "Café americano suave con toque de crema que realza su cuerpo.",
-    imagen: "img/AmericanoH.jpg"
+    imagen: "AmericanoH.jpg"
   },
   {
     id: 3,
@@ -23,7 +23,7 @@ const productos = [
     categoria: "cafe",
     precio: 14.00,
     descripcion: "Bebida fría batida con galleta Oreo, hielo y textura cremosa.",
-    imagen: "img/FrappeOreoH.jpg"
+    imagen: "FrappeOreoH.jpg"
   },
   {
     id: 4,
@@ -31,7 +31,7 @@ const productos = [
     categoria: "cafe",
     precio: 13.50,
     descripcion: "Frappé helado con café y chocolate, ideal para días cálidos.",
-    imagen: "img/FrappeMocaH.jpg"
+    imagen: "FrappeMocaH.jpg"
   },
   {
     id: 5,
@@ -39,7 +39,7 @@ const productos = [
     categoria: "cafe",
     precio: 11.50,
     descripcion: "Espresso con leche fría y hielo, suave y refrescante.",
-    imagen: "img/LatteFrioH.jpg"
+    imagen: "LatteFrioH.jpg"
   },
   {
     id: 6,
@@ -47,7 +47,7 @@ const productos = [
     categoria: "cafe",
     precio: 12.00,
     descripcion: "Bebida de café con leche vaporizada y arte latte en forma de cisne.",
-    imagen: "img/ArtCisneH.jpg"
+    imagen: "ArtCisneH.jpg"
   },
   {
     id: 7,
@@ -55,7 +55,7 @@ const productos = [
     categoria: "cafe",
     precio: 11.50,
     descripcion: "Café con leche espumosa artesanal decorado con corazón.",
-    imagen: "img/ArtCorazonH.jpg"
+    imagen: "ArtCorazonH.jpg"
   },
   {
     id: 8,
@@ -63,7 +63,7 @@ const productos = [
     categoria: "cafe",
     precio: 12.00,
     descripcion: "Espresso con espuma sedosa y diseño tipo rosetta o espiga.",
-    imagen: "img/ArtRosettaH.jpg"
+    imagen: "ArtRosettaH.jpg"
   },
   {
     id: 9,
@@ -71,7 +71,7 @@ const productos = [
     categoria: "cafe",
     precio: 12.50,
     descripcion: "Latte artesanal de barista con detalle de osito en la espuma.",
-    imagen: "img/ArtOsoH.jpg"
+    imagen: "ArtOsoH.jpg"
   },
   {
     id: 10,
@@ -79,7 +79,7 @@ const productos = [
     categoria: "cafe",
     precio: 12.00,
     descripcion: "Café con leche cremosa y vertido artístico en forma de tulipán.",
-    imagen: "img/ArtTulipanH.jpeg"
+    imagen: "ArtTulipanH.jpeg"
   },
 
   // --- BEBIDAS E INFUSIONES ---
@@ -89,7 +89,7 @@ const productos = [
     categoria: "bebidas",
     precio: 8.00,
     descripcion: "Infusión natural ligera y aromática de té verde.",
-    imagen: "img/TeVerdeH.jpeg"
+    imagen: "TeVerdeH.jpeg"
   },
   {
     id: 12,
@@ -97,7 +97,7 @@ const productos = [
     categoria: "bebidas",
     precio: 9.00,
     descripcion: "Infusión frutal con notas vibrantes y dulces de frutos rojos.",
-    imagen: "img/TeFrutosRojosH.jpeg"
+    imagen: "TeFrutosRojosH.jpeg"
   },
   {
     id: 13,
@@ -105,7 +105,7 @@ const productos = [
     categoria: "bebidas",
     precio: 11.00,
     descripcion: "Infusión especiada con leche caliente y aroma reconfortante.",
-    imagen: "img/TeChaiLatteH.jpeg"
+    imagen: "TeChaiLatteH.jpeg"
   },
   {
     id: 14,
@@ -113,7 +113,7 @@ const productos = [
     categoria: "bebidas",
     precio: 8.50,
     descripcion: "Infusión suave de manzanilla endulzada naturalmente con miel.",
-    imagen: "img/TeManzanillaH.jpeg"
+    imagen: "TeManzanillaH.jpeg"
   },
   {
     id: 15,
@@ -121,7 +121,7 @@ const productos = [
     categoria: "bebidas",
     precio: 9.50,
     descripcion: "Bebida fría refrescante con toque cítrico de limón.",
-    imagen: "img/TeHeladoLimonH.jpg"
+    imagen: "TeHeladoLimonH.jpg"
   },
 
   // --- POSTRES ---
@@ -131,7 +131,7 @@ const productos = [
     categoria: "postres",
     precio: 12.00,
     descripcion: "Porción casera de torta de chocolate húmeda y de sabor intenso.",
-    imagen: "img/TortaChocolateH.jpg"
+    imagen: "TortaChocolateH.jpg"
   },
   {
     id: 17,
@@ -139,7 +139,7 @@ const productos = [
     categoria: "postres",
     precio: 11.00,
     descripcion: "Base crocante con relleno cítrico de limón y merengue suave.",
-    imagen: "img/PieLimonH.jpg"
+    imagen: "PieLimonH.jpg"
   },
   {
     id: 18,
@@ -147,7 +147,7 @@ const productos = [
     categoria: "postres",
     precio: 9.50,
     descripcion: "Brownie casero de chocolate con centro suave y borde ligeramente crocante.",
-    imagen: "img/BrownieH.jpg"
+    imagen: "BrownieH.jpg"
   },
   {
     id: 19,
@@ -155,7 +155,7 @@ const productos = [
     categoria: "postres",
     precio: 8.50,
     descripcion: "Porción de 2 alfajores de maicena rellenos con generoso manjarblanco.",
-    imagen: "img/AlfajorMaicenaH.jpg"
+    imagen: "AlfajorMaicenaH.jpg"
   },
   {
     id: 20,
@@ -163,7 +163,7 @@ const productos = [
     categoria: "postres",
     precio: 13.00,
     descripcion: "Postre cremoso con cobertura natural y refrescante de maracuyá.",
-    imagen: "img/CheesecakeMaracuyaH.jpg"
+    imagen: "CheesecakeMaracuyaH.jpg"
   },
 
   // --- COMIDA CASERA ---
@@ -173,7 +173,7 @@ const productos = [
     categoria: "comida",
     precio: 14.50,
     descripcion: "Pan ciabatta con jamón, queso y cebolla caramelizada casera.",
-    imagen: "img/SándwichCiabattaJamónQuesoCebollaH.jpg"
+    imagen: "SándwichCiabattaJamónQuesoCebollaH.jpg"
   },
   {
     id: 22,
@@ -181,7 +181,7 @@ const productos = [
     categoria: "comida",
     precio: 11.50,
     descripcion: "Sándwich mixto dorado a la plancha con jamón y queso.",
-    imagen: "img/SándwichMixtoGrilladoH.jpg"
+    imagen: "SándwichMixtoGrilladoH.jpg"
   },
   {
     id: 23,
@@ -189,7 +189,7 @@ const productos = [
     categoria: "comida",
     precio: 14.00,
     descripcion: "Croissant horneado relleno de pollo casero y papas al hilo crocantes.",
-    imagen: "img/CroissantRellenoPolloPapasHiloH.jpg"
+    imagen: "CroissantRellenoPolloPapasHiloH.jpg"
   },
   {
     id: 24,
@@ -197,7 +197,7 @@ const productos = [
     categoria: "comida",
     precio: 16.50,
     descripcion: "Tostadas artesanales acompañadas de palta fresca y huevo al gusto.",
-    imagen: "img/TostadasPaltaHuevoH.jpg"
+    imagen: "TostadasPaltaHuevoH.jpg"
   },
   {
     id: 25,
@@ -205,7 +205,7 @@ const productos = [
     categoria: "comida",
     precio: 15.50,
     descripcion: "Omelette casero de jamón y queso servido con pan fresco.",
-    imagen: "img/OmeletteClásicoHuevosRevueltos-PanH.jpg"
+    imagen: "OmeletteClásicoHuevosRevueltos-PanH.jpg"
   },
 
   // --- COMBOS PROMOCIONALES ---
@@ -215,7 +215,7 @@ const productos = [
     categoria: "comida",
     precio: 15.00,
     descripcion: "Promoción especial de desayuno.",
-    imagen: "img/SandwichMixtoGrilladoH.jpg"
+    imagen: "SandwichMixtoGrilladoH.jpg"
   },
   {
     id: 102,
@@ -223,7 +223,7 @@ const productos = [
     categoria: "postres",
     precio: 24.00,
     descripcion: "Promoción especial para compartir.",
-    imagen: "img/TortaChocolateH.jpg"
+    imagen: "TortaChocolateH.jpg"
   }
 ];
 
