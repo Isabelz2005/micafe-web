@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MI CAFÉ | Cafetería Orgánica & Delivery</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <img src="img/LOGO.png" alt="Logo MICAFE" class="logo-img">
+      </a>
+      <nav class="nav-links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#recorrido">Cómo pedir</a>
+        <button id="btnAdminToggle" class="btn-outline-light" title="Panel para trabajadores">
+          Panel Personal (<span id="adminBadge">0</span>)
+        </button>
+        <button id="btnAbrirCarrito" class="btn-cart">
+          🛒 Carrito (<span id="cartCount">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Banner Principal -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="badge">Café Orgánico & Comida Casera en Delicias de Villa</span>
+        <h1>El sabor artesanal de MI CAFÉ, ahora directo a tu puerta</h1>
+        <p>Explora nuestra carta completa de cafés de especialidad, comida casera, postres y bebidas. Haz tu pedido en menos de 3 minutos.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn-primary">Ver Catálogo Digital</a>
+          <a href="#promociones" class="btn-secondary">Ver Promociones</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Promociones -->
+  <section id="promociones" class="promos-section container">
+    <h2 class="section-title">Promociones del Día</h2>
+    <div class="promos-grid">
+      <div class="promo-card">
+        <span class="promo-tag">Combo Mañanero</span>
+        <h3>Americano con Crema + Sándwich Mixto Grillado</h3>
+        <p>Ideal para empezar el día con café caliente y sándwich recién grillado.</p>
+        <div class="promo-footer">
+          <span class="promo-price">S/ 17.50 <small>S/ 20.00</small></span>
+          <button class="btn-primary btn-sm" onclick="agregarProducto(101)">Agregar Combo</button>
+        </div>
+      </div>
+      <div class="promo-card">
+        <span class="promo-tag">Tarde Dulce</span>
+        <h3>2 Latte Art Corazón + 1 Torta de Chocolate Húmeda</h3>
+        <p>Comparte una tarde especial en casa u oficina con nuestros favoritos.</p>
+        <div class="promo-footer">
+          <span class="promo-price">S/ 29.50 <small>S/ 35.00</small></span>
+          <button class="btn-primary btn-sm" onclick="agregarProducto(102)">Agregar Combo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo Interactivo -->
+  <section id="catalogo" class="catalog-section container">
+    <div class="catalog-header">
+      <h2 class="section-title">Nuestro Catálogo Digital</h2>
+      <p class="section-subtitle">Filtra por categoría o busca tu producto favorito</p>
+    </div>
+
+    <!-- Barra de búsqueda y filtros -->
+    <div class="controls-bar">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Buscar café, postres, comida casera...">
+      </div>
+      <div class="category-filters" id="categoryFilters">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="cafe">Café</button>
+        <button class="filter-btn" data-category="comida">Comida Casera</button>
+        <button class="filter-btn" data-category="postres">Postres</button>
+        <button class="filter-btn" data-category="bebidas">Bebidas</button>
+      </div>
+    </div>
+
+    <!-- Grilla de productos -->
+    <div class="products-grid" id="productsGrid">
+      <!-- Se renderiza dinámicamente con JavaScript -->
+    </div>
+  </section>
+
+  <!-- Recorrido del Usuario (Basado en el prototipo del proyecto) -->
+  <section id="recorrido" class="steps-section">
+    <div class="container">
+      <h2 class="section-title">¿Cómo realizar tu pedido?</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Explora el catálogo</h3>
+          <p>Filtra entre cafés orgánicos, platos caseros, postres y bebidas con precios claros.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Arma tu carrito</h3>
+          <p>Agrega tus productos favoritos y ajusta las cantidades según tu antojo.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Recibe tu delivery</h3>
+          <p>Ingresa tu dirección en zonas cercanas y recibe tu pedido fresco en casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel Lateral del Carrito y Módulo de Delivery -->
+  <div id="cartOverlay" class="overlay hidden"></div>
+  <aside id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>🛒 Mi Carrito de Compras</h3>
+      <button id="btnCerrarCarrito" class="close-btn">&times;</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <!-- Productos agregados al carrito -->
+    </div>
+
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>Subtotal:</span>
+        <span id="cartSubtotal">S/ 0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Delivery (Zona local):</span>
+        <span id="cartDelivery">S/ 3.00</span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total a pagar:</span>
+        <span id="cartTotal">S/ 0.00</span>
+      </div>
+    </div>
+
+    <!-- Formulario de Entrega a Domicilio -->
+    <form id="deliveryForm" class="delivery-form">
+      <h4>Datos de Entrega (Delivery)</h4>
+      <div class="form-group">
+        <label for="clienteNombre">Nombre completo *</label>
+        <input type="text" id="clienteNombre" required placeholder="Ej. Ana Torres">
+      </div>
+      <div class="form-group">
+        <label for="clienteTelefono">Teléfono / WhatsApp *</label>
+        <input type="tel" id="clienteTelefono" required placeholder="Ej. 987654321">
+      </div>
+      <div class="form-group">
+        <label for="clienteZona">Zona de entrega *</label>
+        <select id="clienteZona" required>
+          <option value="">Selecciona tu zona...</option>
+          <option value="Delicias de Villa">Delicias de Villa (S/ 3.00)</option>
+          <option value="Chorrillos Centro">Chorrillos Centro (S/ 4.00)</option>
+          <option value="La Campiña">La Campiña (S/ 4.00)</option>
+          <option value="Recojo en tienda">Recojo en local MICAFE (Gratis)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="clienteDireccion">Dirección exacta y referencia *</label>
+        <input type="text" id="clienteDireccion" required placeholder="Ej. Av. Principal Mz. B Lt. 4">
+      </div>
+      <div class="form-group">
+        <label for="metodoPago">Método de pago</label>
+        <select id="metodoPago">
+          <option value="Yape / Plin">Yape / Plin contra entrega</option>
+          <option value="Efectivo">Efectivo contra entrega</option>
+          <option value="Tarjeta POS">POS Inalámbrico</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary btn-block">Confirmar Pedido de Delivery</button>
+    </form>
+  </aside>
+
+  <!-- Modal Vista Administrativa para el Personal de MICAFE -->
+  <div id="adminModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>📋 Gestión de Pedidos - Personal MICAFE</h3>
+        <button id="btnCerrarAdmin" class="close-btn">&times;</button>
+      </div>
+      <p class="admin-info">Vista operativa para recepción y despacho de pedidos realizados desde la web.</p>
+      <div id="adminOrdersList" class="admin-orders-list">
+        <!-- Lista de pedidos registrados -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificación flotante -->
+  <div id="toast" class="toast hidden">Producto agregado al carrito</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h4>☕ MI CAFÉ</h4>
+        <p>Café orgánico, comida casera y postres artesanales.</p>
+        <p>📍 Lima, Perú</p>
+      </div>
+      <div>
+        <h4>Horario de Atención</h4>
+        <p>Lunes a Sábado: 7:30 a.m. – 9:30 p.m.</p>
+        <p>Domingos: 8:00 a.m. – 8:00 p.m.</p>
+      </div>
+      <div>
+        <h4>Proyecto E-Commerce 2026</h4>
+        <p>Plataforma desarrollada con HTML, CSS y JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
