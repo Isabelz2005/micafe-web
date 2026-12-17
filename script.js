@@ -163,7 +163,7 @@ const productos = [
     categoria: "postres",
     precio: 13.00,
     descripcion: "Postre cremoso con cobertura natural y refrescante de maracuyá.",
-    imagen: "CheeseCakeMaracuyaH.jpg"
+    imagen: "CheeseCakeMaracuyáH.jpg"
   },
 
   // --- COMIDA CASERA ---
